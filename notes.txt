@@ -1,1 +1,3 @@
 My first Git project
+Leaning git step by step
+
